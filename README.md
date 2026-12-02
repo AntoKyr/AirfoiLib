@@ -13,11 +13,11 @@ The meshing process is fully automated. A few user input variables exist to cont
 
 Dependencies:
 
-Python: python 3.12.2
-\n NURBS - Python: geomdl 5.3.1
-\n NumPy: numpy 2.2.3
-\n Matplotlib: matplotlib 3.10.1
-\n Gmsh: gmsh 4.13.1
+Python: python 3.12.2  
+NURBS - Python: geomdl 5.3.1  
+NumPy: numpy 2.2.3  
+Matplotlib: matplotlib 3.10.1  
+Gmsh: gmsh 4.13.1  
 
 
 # Example Results
